@@ -1,0 +1,80 @@
+{
+  "Make": {
+    "Maruti": 0,
+    "Hyundai": 1,
+    "Honda": 2,
+    "Tata": 3,
+    "Toyota": 4,
+    "Mahindra": 5,
+    "Kia": 6,
+    "Volkswagen": 7,
+    "Skoda": 8,
+    "Renault": 9,
+    "MG": 10
+  },
+
+  "Model": {
+    "Swift": 0,
+    "Baleno": 1,
+    "Wagon R": 2,
+    "Alto": 3,
+    "Dzire": 4,
+    "i20": 5,
+    "Creta": 6,
+    "Venue": 7,
+    "City": 8,
+    "Amaze": 9,
+    "Nexon": 10,
+    "Punch": 11,
+    "Harrier": 12,
+    "Safari": 13,
+    "Innova": 14,
+    "Fortuner": 15,
+    "Brezza": 16,
+    "Ertiga": 17,
+    "Kushaq": 18,
+    "Slavia": 19,
+    "Kiger": 20,
+    "Magnite": 21
+  },
+
+  "Fuel": {
+    "Petrol": 0,
+    "Diesel": 1,
+    "CNG": 2,
+    "Electric": 3
+  },
+
+  "Registration city": {
+    "Delhi": 0,
+    "Mumbai": 1,
+    "Bangalore": 2,
+    "Chennai": 3,
+    "Hyderabad": 4,
+    "Pune": 5,
+    "Kolkata": 6,
+    "Ahmedabad": 7,
+    "Jaipur": 8,
+    "Chandigarh": 9,
+    "Noida": 10,
+    "Gurgaon": 11,
+    "Faridabad": 12,
+    "Lucknow": 13,
+    "Indore": 14
+  },
+
+  "Car documents": {
+    "Original": 1,
+    "Duplicate": 0
+  },
+
+  "Assembly": {
+    "Local": 1,
+    "Imported": 0
+  },
+
+  "Transmission": {
+    "Manual": 0,
+    "Automatic": 1
+  }
+}

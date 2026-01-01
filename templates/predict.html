@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Predict Car Price</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Segoe UI, sans-serif;
+    background:#121212;
+    color:#fff;
+}
+header{
+    padding:20px;
+    background:#1e1e1e;
+    display:flex;
+    justify-content:space-between;
+}
+header a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+.container{
+    max-width:800px;
+    margin:40px auto;
+    padding:30px;
+    background:#1e1e1e;
+    border-radius:10px;
+    box-shadow:0 0 20px rgba(0,0,0,0.6);
+    animation:fade 1s ease;
+}
+@keyframes fade{
+    from{opacity:0; transform:translateY(20px)}
+    to{opacity:1}
+}
+h2{
+    text-align:center;
+    color:#f39c12;
+}
+select,input,button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    border:none;
+    border-radius:5px;
+    background:#2c2c2c;
+    color:white;
+}
+button{
+    background:#f39c12;
+    font-size:1.1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+button:hover{
+    background:#e67e22;
+    transform:scale(1.03);
+}
+</style>
+</head>
+
+<body>
+<header>
+    <div><b>Car Price Predictor</b></div>
+    <div>
+        <a href="/">Home</a>
+    </div>
+</header>
+
+<div class="container">
+<h2>Predict Your Car Price</h2>
+
+<form action="/check" method="POST">
+
+<input type="number" name="year" placeholder="Manufacturing Year (e.g. 2018)" required>
+<input type="number" name="kms_driven" placeholder="Kilometers Driven" min="0" max="500000" required>
+
+<!-- MAKE -->
+<select name="make" required>
+    <option value="">Select Make</option>
+    <option>Maruti</option>
+    <option>Hyundai</option>
+    <option>Honda</option>
+    <option>Tata</option>
+    <option>Toyota</option>
+    <option>Mahindra</option>
+    <option>Kia</option>
+    <option>Volkswagen</option>
+    <option>Skoda</option>
+    <option>Renault</option>
+    <option>MG</option>
+</select>
+
+<!-- MODEL -->
+<select name="model" required>
+    <option value="">Select Model</option>
+    <option>Swift</option>
+    <option>Baleno</option>
+    <option>Wagon R</option>
+    <option>Alto</option>
+    <option>Dzire</option>
+    <option>i20</option>
+    <option>Creta</option>
+    <option>Venue</option>
+    <option>City</option>
+    <option>Amaze</option>
+    <option>Nexon</option>
+    <option>Punch</option>
+    <option>Harrier</option>
+    <option>Safari</option>
+    <option>Innova</option>
+    <option>Fortuner</option>
+    <option>Brezza</option>
+    <option>Ertiga</option>
+    <option>Kushaq</option>
+    <option>Slavia</option>
+    <option>Kiger</option>
+    <option>Magnite</option>
+</select>
+
+<!-- FUEL -->
+<select name="fuel" required>
+    <option value="">Fuel Type</option>
+    <option>Petrol</option>
+    <option>Diesel</option>
+    <option>CNG</option>
+    <option>Electric</option>
+</select>
+
+<!-- REGISTRATION CITY -->
+<select name="registration_city" required>
+    <option value="">Registration City</option>
+    <option>Delhi</option>
+    <option>Mumbai</option>
+    <option>Bangalore</option>
+    <option>Chennai</option>
+    <option>Hyderabad</option>
+    <option>Pune</option>
+    <option>Kolkata</option>
+    <option>Ahmedabad</option>
+    <option>Jaipur</option>
+    <option>Chandigarh</option>
+    <option>Noida</option>
+    <option>Gurgaon</option>
+    <option>Faridabad</option>
+    <option>Lucknow</option>
+    <option>Indore</option>
+</select>
+
+<!-- DOCUMENTS -->
+<select name="car_documents" required>
+    <option value="">Car Documents</option>
+    <option>Original</option>
+    <option>Duplicate</option>
+</select>
+
+<!-- ASSEMBLY -->
+<select name="assembly" required>
+    <option value="">Assembly Type</option>
+    <option>Local</option>
+    <option>Imported</option>
+</select>
+
+<!-- TRANSMISSION -->
+<select name="transmission" required>
+    <option value="">Transmission</option>
+    <option>Manual</option>
+    <option>Automatic</option>
+</select>
+
+<button type="submit">Predict Price</button>
+</form>
+</div>
+</body>
+</html>

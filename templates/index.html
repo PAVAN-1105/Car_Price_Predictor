@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Indian Used Car Price Prediction</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+    background-size:400% 400%;
+    animation:bg 12s ease infinite;
+    font-family:Segoe UI, sans-serif;
+    color:white;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+
+.container{
+    text-align:center;
+    animation:fade 2s ease;
+}
+
+@keyframes fade{
+    from{opacity:0; transform:translateY(20px)}
+    to{opacity:1}
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+p{
+    font-size:1.2rem;
+    opacity:0.85;
+    margin-bottom:30px;
+}
+
+a{
+    padding:18px 40px;
+    font-size:1.2rem;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    background:linear-gradient(45deg,#00bfff,#1e90ff);
+    box-shadow:0 0 15px #00bfff;
+    transition:0.3s;
+}
+
+a:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 30px #00bfff;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+    <h1>Car Price Prediction</h1>
+    <a href="/check">Know Your Car Price</a>
+</div>
+</body>
+</html>
